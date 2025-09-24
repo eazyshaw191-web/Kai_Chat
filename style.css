@@ -1,0 +1,22 @@
+
+:root{
+  --kai-bg:#0b1020; /* dark */
+  --kai-accent:#9b1d1d; /* deep red */
+  --kai-accent-2:#f59e0b; /* amber */
+  --card-bg:#0f1724;
+  --text:#e6e6e6;
+}
+body[data-theme="kai"]{background:linear-gradient(180deg,var(--kai-bg),#071827);color:var(--text);font-family:Inter,system-ui,Arial;margin:0}
+.top{display:flex;justify-content:space-between;align-items:center;padding:12px 18px;background:rgba(0,0,0,0.2)}
+main{display:flex;gap:12px;padding:18px}
+.left{width:260px}
+.right{width:260px}
+.center{flex:1;background:transparent;min-height:480px}
+.card{background:linear-gradient(180deg,rgba(255,255,255,0.03),rgba(255,255,255,0.01));padding:12px;border-radius:10px;margin-bottom:12px}
+button{background:var(--kai-accent);border:none;color:white;padding:8px 10px;border-radius:6px;cursor:pointer}
+input{padding:8px;border-radius:6px;border:1px solid rgba(255,255,255,0.05);background:transparent;color:var(--text);width:100%;margin-bottom:6px}
+.peer{margin-bottom:10px;padding:8px}
+.peerHeader{display:flex;justify-content:space-between}
+.wave{background:#0b1220;border-radius:6px}
+.entryEffect{display:inline-block;padding:6px 10px;margin:6px;border-radius:999px;background:linear-gradient(90deg,var(--kai-accent),var(--kai-accent-2));color:white;animation:pop 900ms ease}
+@keyframes pop{0%{transform:scale(.6);opacity:0}60%{transform:scale(1.05);opacity:1}100%{transform:scale(1)}}

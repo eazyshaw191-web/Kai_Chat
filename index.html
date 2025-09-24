@@ -1,0 +1,84 @@
+
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Kai Chat</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body data-theme="kai">
+  <div id="app">
+    <header class="top">
+      <h1>Kai Chat</h1>
+      <div id="auth">
+        <input id="email" placeholder="email" />
+        <input id="password" placeholder="password" type="password" />
+        <input id="name" placeholder="display name" />
+        <button id="register">Register</button>
+        <button id="login">Login</button>
+        <button id="logout" style="display:none">Logout</button>
+      </div>
+    </header>
+
+    <main>
+      <aside class="left">
+        <div class="card">
+          <h3>Profile</h3>
+          <p id="profileName">Not logged in</p>
+          <p>Coins: <span id="coins">0</span></p>
+          <p>VIP: <span id="vip">0</span></p>
+          <button id="buyCoins">Purchase Coins (mock)</button>
+          <button id="buyVip">Buy VIP (mock)</button>
+          <p>CEO functions available if you are the configured CEO.</p>
+        </div>
+        <div class="card">
+          <h3>Create / Join Room</h3>
+          <input id="roomName" placeholder="room name" />
+          <button id="createRoom">Create & Join</button>
+          <div id="roomsList"></div>
+        </div>
+
+        <div class="card">
+          <h3>Gifts</h3>
+          <div id="gifts"></div>
+        </div>
+      </aside>
+
+      <section class="center">
+        <div id="entryLog"></div>
+        <div id="roomArea"></div>
+      </section>
+
+      <aside class="right">
+        <div class="card">
+          <h3>Controls</h3>
+          <button id="toggleMic" disabled>Toggle Mic</button>
+          <label>Send level
+            <select id="sendLevel"><option>1</option><option>2</option><option>3</option></select>
+          </label>
+        </div>
+        <div class="card">
+          <h3>Cards</h3>
+          <div id="cards"></div>
+        </div>
+      </aside>
+    </main>
+
+    <footer class="bottom">
+      <small>Offline/local app. For production you'd add TURN servers, payment gateway, and authentication hardening.</small>
+    </footer>
+  </div>
+
+  <template id="peerTpl">
+    <div class="peer card">
+      <div class="peerHeader"><strong class="name"></strong> <span class="vip"></span></div>
+      <canvas width="300" height="40" class="wave"></canvas>
+      <audio autoplay playsinline></audio>
+      <div class="actions"><button class="sendGift">Send Gift</button></div>
+    </div>
+  </template>
+
+  <script src="/client.js"></script>
+</body>
+</html>
